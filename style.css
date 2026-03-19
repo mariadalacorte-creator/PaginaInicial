@@ -1,0 +1,98 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #EDE2D1;
+}
+
+.header {
+  background: #7a5a44;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 40px;
+}
+
+.logo {
+  width: 80px;
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.coin {
+  width: 40px;
+}
+
+nav a {
+  background: #EDE2D1;
+  padding: 8px 15px;
+  border-radius: 13px;
+  text-decoration: none;
+  color: #5a3e2b;
+  font-weight: bold;
+}
+
+.hamburger {
+  width: 40px;
+  cursor: pointer;
+}
+
+.linhaxadrez{
+    height: 20px;
+    margin-top: 25px;
+    background: conic-gradient(
+        #7b5a46 25%,
+        #EDE2D1 25% 50%,
+        #735344 50% 75%,
+        #EDE2D1 75%
+    );
+    background-size: 20px 20px;
+}
+
+/* CARROSSEL */
+.carrossel {
+  width: 100%;
+  height: 250px;
+  overflow: hidden;
+  position: relative;
+}
+
+.slide {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  position: absolute;
+  opacity: 0;
+  transition: opacity 0.5s;
+}
+
+.slide.active {
+  opacity: 1;
+}
+
+.informacao {
+  background: #EDE2D1;
+  display: flex;
+  justify-content: space-around;
+  padding: 30px;
+  flex-wrap: wrap;
+}
+
+.local img {
+  width: 300px;
+  margin-top: 50px;
+}
+
+.mapa iframe {
+  width: 300px;
+  height: 200px;
+  border: none;
+  margin-top: 50px;
+}
+
+.horarios {
+  color: #4C2A1B;
+}

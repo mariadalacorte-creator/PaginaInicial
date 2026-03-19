@@ -1,0 +1,57 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    margin:0;
+    font-family: Arial;
+    background:#EDE2D1;
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+    background:#4C2A1B;
+    color:white;
+}
+
+nav a{
+    margin:0 10px;
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+}
+
+.menu-icon{
+    font-size:25px;
+}
+
+.info{
+    display:flex;
+    justify-content:space-around;
+    padding:40px;
+}
+
+.endereco{
+    background:#8b6a4c;
+    padding:20px;
+    color:white;
+    border-radius:10px;
+}
+
+.mapa iframe{
+    width:300px;
+    height:300px;
+    border:0;
+}
+
+.horario{
+    color:#4a2e1f;
+}
+
+.horario h2{
+    margin-bottom:10px;
+}
